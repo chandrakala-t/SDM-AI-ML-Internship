@@ -1,0 +1,9 @@
+Model,Metric,Value
+Linear Regression,MAE,20.809397730838672
+Linear Regression,MSE,928.6125943999361
+Linear Regression,RMSE,30.4731454628487
+Linear Regression,R2 Score,0.39989994844401944
+Logistic Regression,Accuracy,0.8044692737430168
+Logistic Regression,Precision,0.7931034482758621
+Logistic Regression,Recall,0.6666666666666666
+Logistic Regression,F1 Score,0.7244094488188977
