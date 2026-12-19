@@ -1,0 +1,39 @@
+
+MODEL EVALUATION INTERPRETATION
+
+Model: Logistic Regression
+Dataset: Titanic
+Target: Passenger Survival
+
+Accuracy: 0.8045
+Precision: 0.7931
+Recall: 0.6667
+F1 Score: 0.7244
+ROC-AUC: 0.8437
+
+Confusion Matrix Interpretation:
+
+True Negatives: 98
+False Positives: 12
+False Negatives: 23
+True Positives: 46
+
+The model correctly identified 46 passengers
+who survived and 98 passengers who did not survive.
+
+It incorrectly predicted 12 passengers as survivors
+and missed 23 actual survivors.
+
+Precision measures how many predicted survivors
+were actually survivors.
+
+Recall measures how many actual survivors
+were correctly identified.
+
+F1 Score balances precision and recall.
+
+ROC-AUC measures how well the model distinguishes
+between the two survival classes.
+
+The results represent performance on the held-out
+test dataset.
